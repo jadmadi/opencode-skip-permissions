@@ -19,9 +19,9 @@ curl -fsSL \
   -o ~/.config/opencode/plugins/skip-permissions.ts
 ```
 
-For one project, put it in `.opencode/plugins/`. Tested against OpenCode v2.1.4.
+For one project, put it in `.opencode/plugins/`. Tested against OpenCode v2.5.1.
 
-To pin a release, replace `main` in the URL with a tag such as `v2026.10.1`.
+To pin a release, replace `main` in the URL with a tag such as `v2026.12.0`.
 
 ## Use
 
@@ -50,6 +50,7 @@ without one. Use it only in a workspace you trust, and turn it off when done.
 
 ```sh
 bun test
+aube run test:tear
 ```
 
 ## Attribution
